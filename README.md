@@ -2,11 +2,11 @@
 
 将用户照片制作成理光负片、富士胶片、柯达色彩或奥林巴斯 CCD 风格，输出上下分屏相机展示图和独立效果照片。
 
-## 完整 Skill 包
+## 安装
 
-下载 [ai-camera-simulator.zip](ai-camera-simulator.zip)，解压后使用其中的 `ai-camera-simulator/` 文件夹。完整包包含 `SKILL.md`、`scripts/`、`references/` 与 `assets/`，保留全部相对路径。
+在支持 GitHub 链接导入的平台中，粘贴本仓库地址 `https://github.com/1NWZ/ai-camera-simulator`。如果平台要求提供技能文件的链接，请使用根目录的 [SKILL.md](SKILL.md)。
 
-本仓库以完整压缩包交付；请解压后使用，不要把 ZIP 本身当作 Skill 文件夹。
+仓库根目录包含完整技能，`scripts/`、`references/` 和 `assets/` 与 `SKILL.md` 同级。如需手动安装，也可以下载 [ai-camera-simulator.zip](ai-camera-simulator.zip)，解压后使用内层的 `ai-camera-simulator/` 文件夹。
 
 ## 当前规则
 
@@ -25,11 +25,11 @@
 
 也可直接指定：“理光负片”“富士胶片”“柯达色彩”或“奥林巴斯 CCD”。
 
-图像制作需要可用的 AI 图像编辑工具；代码后期依赖 Python 3、Pillow 和 NumPy，详见解压后的 `SKILL.md` 与 `scripts/requirements.txt`。
+图像制作需要可用的 AI 图像编辑工具；代码后期依赖 Python 3、Pillow 和 NumPy，详见 [SKILL.md](SKILL.md) 与 [scripts/requirements.txt](scripts/requirements.txt)。
 
 参考照片按用户提供的风格素材保留，品牌名称用于创作方向，不代表官方色彩标定。未额外授予第三方图片的再分发许可。
 
 ## 开源许可
 
-原创 Skill 文本与代码采用 [MIT License](LICENSE)，包括压缩包内对应文件。参考照片与相机素材不在 MIT 授权范围内，详见 [第三方素材说明](THIRD_PARTY_NOTICES.md)。
+仓库和压缩包内的原创 Skill 文本与代码采用 [MIT License](LICENSE)。参考照片与相机素材不在 MIT 授权范围内，详见 [第三方素材说明](THIRD_PARTY_NOTICES.md)。
 
