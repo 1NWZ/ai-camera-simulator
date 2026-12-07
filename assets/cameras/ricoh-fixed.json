@@ -1,0 +1,21 @@
+{
+  "id": "ricoh-fixed",
+  "file": "ricoh-fixed.png",
+  "screen_quad": [
+    253,
+    284,
+    632,
+    284,
+    632,
+    537,
+    253,
+    537
+  ],
+  "source": "references/ricoh-current/01.jpg",
+  "crop": [
+    0,
+    45,
+    1080,
+    765
+  ]
+}

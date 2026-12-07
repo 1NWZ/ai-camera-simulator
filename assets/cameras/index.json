@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "file": "camera-01.png",
+    "screen_quad": [
+      156,
+      174,
+      369,
+      175,
+      369,
+      329,
+      157,
+      329
+    ],
+    "width": 736,
+    "height": 488,
+    "source_name": "310cf0abeb8d7f2337d05e779dd19018.jpg",
+    "kind": "compact"
+  },
+  {
+    "id": 2,
+    "file": "camera-02.png",
+    "screen_quad": [
+      177,
+      116,
+      466,
+      116,
+      466,
+      327,
+      177,
+      327
+    ],
+    "width": 736,
+    "height": 483,
+    "source_name": "64bfc073718822edebb0426fa5fc9cb9.jpg",
+    "kind": "compact"
+  },
+  {
+    "id": 3,
+    "file": "camera-03.png",
+    "screen_quad": [
+      251,
+      285,
+      764,
+      282,
+      763,
+      665,
+      250,
+      666
+    ],
+    "width": 1200,
+    "height": 800,
+    "source_name": "fb14d3e0c5348d03f3d41d553a9177e5.jpg",
+    "kind": "compact"
+  },
+  {
+    "id": 4,
+    "file": "camera-04.png",
+    "screen_quad": [
+      287,
+      253,
+      787,
+      252,
+      807,
+      641,
+      284,
+      642
+    ],
+    "width": 1200,
+    "height": 799,
+    "source_name": "7f70430198158e3644b81497f92bec16.jpg",
+    "kind": "compact"
+  },
+  {
+    "id": 5,
+    "file": "camera-05.png",
+    "screen_quad": [
+      294,
+      306,
+      548,
+      307,
+      549,
+      499,
+      295,
+      499
+    ],
+    "width": 1200,
+    "height": 800,
+    "source_name": "b758f3900aa898aa9a40f688235bf0fa.jpg",
+    "kind": "compact"
+  }
+]
